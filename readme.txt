@@ -4,8 +4,8 @@ Contributors: wpyog
 Donate link: https://poppinsdigital.com/
 Tags: documents, document management, pdf, file download, document library
 Requires at least: 5.0
-Tested up to: 7.1
-Stable tag: 1.5.4
+Tested up to: 7.2
+Stable tag: 1.5.5
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -88,6 +88,9 @@ Yes. The shortcode works in any editor or page builder that supports WordPress s
 6. Category Document List (Frontend) — filtered list with date badge, download button, and description.
 
 == Changelog ==
+
+= 1.5.5 =
+* Tested with WordPress 7.2. No functional changes.
 
 = 1.5.4 =
 Security
@@ -182,6 +185,9 @@ Code Quality / Security
 * Added sanitize function for the text input field.
 
 == Upgrade Notice ==
+
+= 1.5.5 =
+Compatibility update for WordPress 7.2. Safe to update.
 
 = 1.5.4 =
 Security hardening: header injection prevention in the file download handler. Recommended update.
